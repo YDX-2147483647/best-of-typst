@@ -2473,3 +2473,8 @@ projects:
     homepage: https://lfreyes97.github.io/grammata/
     category: writing--text
     labels: [app, multilingual]
+
+  - name: typst-xlatory
+    github_id: marcwiki/typst-xlatory
+    category: convert
+    labels: [cli, multilingual]

@@ -2285,9 +2285,9 @@ projects:
     labels: [web, non-english]
 
   - name: Typst2ANSI
-    codeberg_id: noClaps/typst2ansi
-    # NOTE: This license was manually recorded on 2026-10-02.
-    license: 0BSD
+    # The author has moved from Codeberg to GitHub, and the Codeberg repo has become invisible as of 2026-12-01.
+    # codeberg_id: noClaps/typst2ansi
+    github_id: noClaps/typst2ansi
     category: mix
     labels: [web]
 

@@ -2478,3 +2478,8 @@ projects:
     github_id: marcwiki/typst-xlatory
     category: convert
     labels: [cli, multilingual]
+
+  - name: Typbase
+    github_id: lemueldls/typbase
+    category: writing--visual
+    labels: [app, web]

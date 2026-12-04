@@ -2249,7 +2249,7 @@ projects:
     category: coding--service
     labels: [api]
 
-  - name: Galley
+  - name: Accapo
     github_id: vitofico/galley
     category: writing--text
     labels: [web]

@@ -2483,3 +2483,8 @@ projects:
     github_id: lemueldls/typbase
     category: writing--visual
     labels: [app, web]
+
+  - name: LabShelf
+    github_id: labshelf/labshelf
+    category: writing--text
+    labels: [extension]

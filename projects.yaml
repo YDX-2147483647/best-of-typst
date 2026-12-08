@@ -2488,3 +2488,9 @@ projects:
     github_id: labshelf/labshelf
     category: writing--text
     labels: [extension]
+
+  - name: quillmark-js
+    github_id: birdorbs/quillmark-js
+    category: convert
+    labels: [runnable, extension]
+    npm_id: quillmark

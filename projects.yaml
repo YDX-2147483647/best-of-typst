@@ -2489,6 +2489,12 @@ projects:
     category: writing--text
     labels: [extension]
 
+  - name: quillmark-js
+    github_id: birdorbs/quillmark-js
+    category: convert
+    labels: [runnable, extension]
+    npm_id: quillmark
+
   - name: typst-slide-lint
     github_id: kimushun1101/typst-slide-lint
     category: writing--assist

@@ -2488,3 +2488,8 @@ projects:
     github_id: labshelf/labshelf
     category: writing--text
     labels: [extension]
+
+  - name: Typforge
+    github_id: Flint6872/typforge
+    category: writing--text
+    labels: [app]

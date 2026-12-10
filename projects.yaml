@@ -2494,3 +2494,13 @@ projects:
     category: convert
     labels: [runnable, extension]
     npm_id: quillmark
+
+  - name: typst-slide-lint
+    github_id: kimushun1101/typst-slide-lint
+    category: writing--assist
+    labels: [runnable, extension, non-english]
+
+  - name: Typforge
+    github_id: Flint6872/typforge
+    category: writing--text
+    labels: [app]

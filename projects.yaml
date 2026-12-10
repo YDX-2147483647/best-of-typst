@@ -2493,3 +2493,8 @@ projects:
     github_id: kimushun1101/typst-slide-lint
     category: writing--assist
     labels: [runnable, extension, non-english]
+
+  - name: Typforge
+    github_id: Flint6872/typforge
+    category: writing--text
+    labels: [app]

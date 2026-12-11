@@ -2504,3 +2504,8 @@ projects:
     github_id: Flint6872/typforge
     category: writing--text
     labels: [app]
+
+  - name: Typrest
+    github_id: talis-fb/typrest
+    category: coding--service
+    labels: [cli, runnable]

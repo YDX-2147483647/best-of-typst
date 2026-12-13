@@ -2509,3 +2509,8 @@ projects:
     github_id: talis-fb/typrest
     category: coding--service
     labels: [cli, runnable]
+
+  - name: UniTeX
+    github_id: kokic/UniTeX
+    category: math
+    labels: [web]

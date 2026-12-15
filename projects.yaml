@@ -2519,3 +2519,8 @@ projects:
     github_id: marcwiki/book-flow
     category: convert
     labels: [runnable, multilingual]
+
+  - name: Agent Domain Publishing
+    github_id: agent-domain-platforms/publishing-pdf
+    category: misc
+    labels: [runnable]

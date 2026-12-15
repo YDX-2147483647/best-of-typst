@@ -2491,6 +2491,7 @@ projects:
 
   - name: qmdocx
     github_id: birdorbs/quillmark
+    # NOTE: This homepage and description were manually recorded on 2026-12-15 to override GitHub.
     homepage: https://quillmark.dev/typst-to-word/
     description: |
       Typst to Word: compiles a .typ file into a .docx that Word edits as its own.

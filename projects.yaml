@@ -2514,3 +2514,8 @@ projects:
     github_id: kokic/UniTeX
     category: math
     labels: [web]
+
+  - name: Book-Flow
+    github_id: marcwiki/book-flow
+    category: convert
+    labels: [runnable, multilingual]

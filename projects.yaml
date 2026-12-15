@@ -2489,11 +2489,15 @@ projects:
     category: writing--text
     labels: [extension]
 
-  - name: quillmark-js
-    github_id: birdorbs/quillmark-js
+  - name: qmdocx
+    github_id: birdorbs/quillmark
+    # NOTE: This homepage and description were manually recorded on 2026-12-15 to override GitHub.
+    homepage: https://quillmark.dev/typst-to-word/
+    description: |
+      Typst to Word: compiles a .typ file into a .docx that Word edits as its own.
+    cargo_id: quillmark-docx-cli
     category: convert
-    labels: [runnable, extension]
-    npm_id: quillmark
+    labels: [cli]
 
   - name: typst-slide-lint
     github_id: kimushun1101/typst-slide-lint

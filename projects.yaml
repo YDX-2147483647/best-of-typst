@@ -2528,3 +2528,9 @@ projects:
     github_id: agent-domain-platforms/publishing-pdf
     category: misc
     labels: [runnable]
+
+  - name: dprint-plugin-typstyle
+    github_id: dprint/dprint-plugin-typstyle
+    category: writing--assist
+    labels: [web, extension]
+    npm_id: @dprint/typstyle

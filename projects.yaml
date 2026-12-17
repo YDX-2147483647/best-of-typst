@@ -2528,3 +2528,8 @@ projects:
     github_id: agent-domain-platforms/publishing-pdf
     category: misc
     labels: [runnable]
+
+  - name: Tinymist WASM Bundler
+    github_id: Uhrendoktor/tinymist-wasm-bundler
+    category: writing--text
+    labels: [extension]

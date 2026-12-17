@@ -2531,6 +2531,8 @@ projects:
 
   - name: dprint-plugin-typstyle
     github_id: dprint/dprint-plugin-typstyle
+    # NOTE: This homepage was manually recorded on 2026-12-17.
+    homepage: https://dprint.dev/plugins/typstyle/
     category: writing--assist
     labels: [web, extension]
-    npm_id: @dprint/typstyle
+    npm_id: "@dprint/typstyle"

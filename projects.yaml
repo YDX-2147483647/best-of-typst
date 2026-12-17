@@ -2528,3 +2528,9 @@ projects:
     github_id: agent-domain-platforms/publishing-pdf
     category: misc
     labels: [runnable]
+
+  - name: Basira Vision
+    github_id: gushmazuko/basira-vision
+    category: misc
+    labels: [runnable]
+    pypi_id: basira-vision

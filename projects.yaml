@@ -2528,3 +2528,7 @@ projects:
     github_id: agent-domain-platforms/publishing-pdf
     category: misc
     labels: [runnable]
+
+  - name: typst-to-word-bench
+    github_id: birdorbs/typst-to-word-bench
+    category: convert

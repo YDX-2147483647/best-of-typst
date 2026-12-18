@@ -2537,3 +2537,24 @@ projects:
       A fork of Typst that exports straight to PowerPoint (.pptx).
     category: convert
     labels: [cli, runnable]
+
+  - name: Tinymist WASM Bundler
+    github_id: Uhrendoktor/tinymist-wasm-bundler
+    category: writing--text
+    labels: [extension]
+
+  - name: typewrit
+    github_id: Vincent-Gustafsson/typewrit
+    category: writing--text
+    labels: [web]
+
+  - name: Typhiv
+    github_id: Typhiv/Typhiv
+    category: writing--text
+    labels: [app, multilingual]
+
+  - name: Basira Vision
+    github_id: gushmazuko/basira-vision
+    category: misc
+    labels: [runnable]
+    pypi_id: basira-vision

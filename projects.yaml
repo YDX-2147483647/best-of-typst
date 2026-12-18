@@ -2499,6 +2499,10 @@ projects:
     category: convert
     labels: [cli]
 
+  - name: typst-to-word-bench
+    github_id: birdorbs/typst-to-word-bench
+    category: convert
+
   - name: typst-slide-lint
     github_id: kimushun1101/typst-slide-lint
     category: writing--assist

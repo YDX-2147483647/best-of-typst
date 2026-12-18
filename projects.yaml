@@ -2529,6 +2529,15 @@ projects:
     category: misc
     labels: [runnable]
 
+  - name: TJC-LP/typst
+    github_id: TJC-LP/typst
+    # NOTE: This homepage and description were manually recorded on 2026-12-17 to override GitHub.
+    homepage: https://github.com/TJC-LP/typst/wiki
+    description: |
+      A fork of Typst that exports straight to PowerPoint (.pptx).
+    category: convert
+    labels: [cli, runnable]
+
   - name: Tinymist WASM Bundler
     github_id: Uhrendoktor/tinymist-wasm-bundler
     category: writing--text

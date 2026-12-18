@@ -2528,3 +2528,8 @@ projects:
     github_id: agent-domain-platforms/publishing-pdf
     category: misc
     labels: [runnable]
+
+  - name: Typhiv
+    github_id: Typhiv/Typhiv
+    category: writing--text
+    labels: [app, multilingual]

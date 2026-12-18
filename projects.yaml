@@ -2533,3 +2533,8 @@ projects:
     github_id: Vincent-Gustafsson/typewrit
     category: writing--text
     labels: [web]
+
+  - name: Typhiv
+    github_id: Typhiv/Typhiv
+    category: writing--text
+    labels: [app, multilingual]

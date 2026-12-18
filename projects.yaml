@@ -2529,6 +2529,11 @@ projects:
     category: misc
     labels: [runnable]
 
+  - name: convert-typst-docs
+    github_id: apcamargo/convert-typst-docs
+    category: docs-infra
+    labels: [runnable]
+
   - name: dprint-plugin-typstyle
     github_id: dprint/dprint-plugin-typstyle
     # NOTE: This homepage was manually recorded on 2026-12-17.

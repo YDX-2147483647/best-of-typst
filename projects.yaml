@@ -2529,6 +2529,11 @@ projects:
     category: misc
     labels: [runnable]
 
+  - name: Tinymist WASM Bundler
+    github_id: Uhrendoktor/tinymist-wasm-bundler
+    category: writing--text
+    labels: [extension]
+
   - name: typewrit
     github_id: Vincent-Gustafsson/typewrit
     category: writing--text

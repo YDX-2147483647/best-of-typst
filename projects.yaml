@@ -2577,3 +2577,12 @@ projects:
     category: misc
     labels: [runnable]
     pypi_id: basira-vision
+
+  - name: Документация Typst
+    # Only the files in `content/docs/typst/` are relevant.
+    github_id: typst-gost/website
+    # NOTE: This description was manually recorded on 2026-12-18 to override GitHub.
+    description: |
+      Russian translation of Typst Documentation, with editable examples rendered in real time, maintained by the Typst Gost community.
+    category: docs
+    labels: [web, non-english]

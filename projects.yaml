@@ -2218,7 +2218,9 @@ projects:
 
   - name: Texpile
     github_id: texpile/texpile
-    category: writing--text
+    # Texpile supports both text and visual editing, but the latter makes it stand out.
+    # Therefore, it's categorized under the latter.
+    category: writing--visual
     labels: [app]
 
   - name: TypFormula

@@ -2575,3 +2575,8 @@ projects:
     category: misc
     labels: [runnable]
     pypi_id: basira-vision
+
+  - name: ggtypst
+    github_id: Yousa-Mirage/ggtypst
+    category: coding--compiler
+    labels: [api]

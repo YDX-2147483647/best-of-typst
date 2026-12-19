@@ -2221,7 +2221,7 @@ projects:
     # Texpile supports both text and visual editing, but the latter makes it stand out.
     # Therefore, it's categorized under the latter.
     category: writing--visual
-    labels: [app]
+    labels: [app, multilingual]
 
   - name: TypFormula
     github_id: Chenyang-Wang-1999/TypFormula

@@ -2218,8 +2218,10 @@ projects:
 
   - name: Texpile
     github_id: texpile/texpile
-    category: writing--text
-    labels: [app]
+    # Texpile supports both text and visual editing, but the latter makes it stand out.
+    # Therefore, it's categorized under the latter.
+    category: writing--visual
+    labels: [app, multilingual]
 
   - name: TypFormula
     github_id: Chenyang-Wang-1999/TypFormula
@@ -2575,6 +2577,15 @@ projects:
     category: misc
     labels: [runnable]
     pypi_id: basira-vision
+
+  - name: Документация Typst
+    # Only the files in `content/docs/typst/` are relevant.
+    github_id: typst-gost/website
+    # NOTE: This description was manually recorded on 2026-12-18 to override GitHub.
+    description: |
+      Russian translation of Typst Documentation, with editable examples rendered in real time, maintained by the Typst Gost community.
+    category: docs
+    labels: [web, non-english]
 
   - name: ggtypst
     github_id: Yousa-Mirage/ggtypst

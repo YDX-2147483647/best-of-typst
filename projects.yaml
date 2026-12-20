@@ -2586,3 +2586,8 @@ projects:
       Russian translation of Typst Documentation, with editable examples rendered in real time, maintained by the Typst Gost community.
     category: docs
     labels: [web, non-english]
+
+  - name: ggtypst
+    github_id: Yousa-Mirage/ggtypst
+    category: coding--compiler
+    labels: [api]

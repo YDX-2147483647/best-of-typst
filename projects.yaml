@@ -2597,3 +2597,8 @@ projects:
     category: convert
     labels: [runnable]
     cargo_id: tyro
+
+  - name: Tylina
+    github_id: tylina/tylina
+    category: writing--visual
+    labels: [app, web, multilingual]

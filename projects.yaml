@@ -2591,3 +2591,9 @@ projects:
     github_id: Yousa-Mirage/ggtypst
     category: coding--compiler
     labels: [api]
+
+  - name: Tyro
+    homepage: https://git.sr.ht/~retroflexivity/tyro
+    category: convert
+    labels: [runnable]
+    cargo_id: tyro

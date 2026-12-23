@@ -2597,3 +2597,8 @@ projects:
     category: convert
     labels: [runnable]
     cargo_id: tyro
+
+  - name: typtk
+    codeberg_id: ensko/typtk
+    category: misc
+    labels: [runnable]

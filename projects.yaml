@@ -2598,6 +2598,11 @@ projects:
     labels: [runnable]
     cargo_id: tyro
 
+  - name: Tylina
+    github_id: tylina/tylina
+    category: writing--visual
+    labels: [app, web, multilingual]
+
   - name: Holotyp
     github_id: maucejo/Holotyp
     category: misc

@@ -2598,7 +2598,19 @@ projects:
     labels: [runnable]
     cargo_id: tyro
 
+  - name: Tylina
+    github_id: tylina/tylina
+    category: writing--visual
+    labels: [app, web, multilingual]
+
+  - name: Holotyp
+    github_id: maucejo/Holotyp
+    category: misc
+    labels: [extension]
+
   - name: typtk
     codeberg_id: ensko/typtk
+    # NOTE: This license was manually recorded on 2026-12-24.
+    license: GPL-3.0-or-later
     category: misc
     labels: [runnable]

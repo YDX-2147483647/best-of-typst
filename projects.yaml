@@ -2614,3 +2614,7 @@ projects:
     license: GPL-3.0-or-later
     category: misc
     labels: [runnable]
+
+  - name: Typst Gboard Dictionary
+    github_id: Eisiem/typst-gboard-dictionary
+    category: math

@@ -45,7 +45,17 @@ Note that these licenses are different from CC BY-SA 4.0 [used by the main TCDM 
 
 ## Changelog
 
-### 0.0.4 (current)
+### (unreleased)
+
+Changed:
+
+- Allow Maven packages to lack the `maven_latest_release_published_at` field.
+
+  Previously, this field was fetched from [libraries.io](https://en.wikipedia.org/wiki/Libraries.io), but it was shut down on 2026-11-30. This forces the best-of-generator fork to [migrate](https://github.com/YDX-2147483647/best-of-generator/pull/10) to [ecosyste.ms](https://packages.ecosyste.ms/registries/repo1.maven.org/packages).
+
+  However, the data for Maven packages in ecosyste.ms is very incomplete at present ([ecosyste-ms/packages#2042](https://github.com/ecosyste-ms/packages/issues/2042 "Maven Central missing-package discovery only considers artifacts in the archetype catalog · Issue #2042 · ecosyste-ms/packages")). Therefore, it is more practical to ignore silently if the data is missing.
+
+### [0.0.4](https://typst.app/universe/package/tcdm/0.0.4) - 2026-08-26
 
 Fixed:
 

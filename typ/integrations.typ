@@ -169,7 +169,15 @@
     _link(p.maven_url)[Maven]
 
     _metrics(
-      _icon-date("⏱️", p.maven_latest_release_published_at, title: BABEL.latest-release-published-at),
+      _icon-date(
+        "⏱️",
+        // The data for Maven packages in ecosyste.ms is very incomplete at present.
+        // Therefore, this field may not exist.
+        // https://github.com/YDX-2147483647/best-of-generator/pull/10
+        // https://github.com/ecosyste-ms/packages/issues/2042
+        p.at("maven_latest_release_published_at", default: none),
+        title: BABEL.latest-release-published-at,
+      ),
     )
 
     let (group, artifact) = p.maven_id.split(":")
